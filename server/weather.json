@@ -1,0 +1,17 @@
+{
+
+    "mcpServers":{
+    
+    "weather": {
+            "command": "uv",
+            "args": [
+              "run",
+              "--with",
+              "mcp[cli]",
+              "mcp",
+              "run",
+              "Users/rajaanthonysamy/OPENAI_PROJECT/My_projects/macpserver/server/weather.py"
+            ]
+        }
+    }
+}
